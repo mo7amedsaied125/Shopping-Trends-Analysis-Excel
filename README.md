@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard analyzing **3,900 customer transactions** to explore shopping behavior, purchasing patterns, and sales performance.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview]([images/dashboard.png](https://github.com/mo7amedsaied125/Shopping-Trends-Analysis-Excel/blob/main/dashboard.png))
 
 ## Project Overview
 
