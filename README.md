@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard analyzing **3,900 customer transactions** to explore shopping behavior, purchasing patterns, and sales performance.
 
-![Dashboard Preview]dashboard.png
+![Dashboard Preview](dashboard.png)
 
 ## Project Overview
 
